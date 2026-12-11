@@ -58,8 +58,9 @@
   });
 
   /* ---- Quote capture ----
-     Quote CTAs link to the hosted Rotor form (forms.getrotor.com/f/13xi9igt),
-     which opens in a new tab. No in-page form handling needed. */
+     The quote form is an embedded Flyra form (app.flyra.io/f/wqb4s123). Its
+     own inline script handles auto-resize, redirect, and conversion tracking.
+     No in-page form handling needed here. */
 
   /* ---- Highlight active nav link ---- */
   const page = location.pathname.split('/').pop() || 'index.html';
