@@ -2517,10 +2517,9 @@ body.menu-open .alert-bar {
 }
 
 .site-footer .footer-logo .logo-img {
-  /* Logo art has a white background; round it into a clean tile so it reads
-     intentionally against the dark footer instead of a hard white square. */
-  border-radius: 14px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, .28);
+  /* New stacked H2O/Bros mark is transparent — no tile/shadow needed. */
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .footer-grid {
