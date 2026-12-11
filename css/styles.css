@@ -12,6 +12,8 @@
   --color-accent-light: #16233F;
   --color-cta: #40C0F0;
   --color-cta-hover: #22B0E8;
+  --color-gold: #F8C828;
+  --color-gold-hover: #E4B41C;
   --color-success: #10B981;
   --color-text: #E7ECF5;
   --color-text-muted: #9DABC2;
@@ -221,12 +223,12 @@ textarea {
 }
 
 .btn-primary {
-  background: var(--color-cta);
+  background: var(--color-gold);
   color: var(--color-primary);
 }
 
 .btn-primary:hover {
-  background: var(--color-cta-hover);
+  background: var(--color-gold-hover);
   transform: translateY(-2px);
 }
 
@@ -1033,7 +1035,7 @@ body.menu-open .alert-bar {
 }
 
 .stat-number-accent {
-  color: var(--color-cta);
+  color: var(--color-gold);
 }
 
 .stat-label {
@@ -1617,6 +1619,7 @@ body.menu-open .alert-bar {
 .stars {
   display: flex;
   gap: 3px;
+  color: var(--color-gold);
 }
 
 .star {
@@ -2903,7 +2906,7 @@ body.menu-open .alert-bar {
   }
   .mcta--quote {
     flex: 1.4;
-    background: var(--color-cta);
+    background: var(--color-gold);
     color: var(--color-primary);
   }
   body { padding-bottom: 70px; }
