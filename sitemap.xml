@@ -12,18 +12,6 @@
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://h2obros.com/pressure-washing</loc>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://h2obros.com/house-washing</loc>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://h2obros.com/roof-washing</loc>
-  <priority>0.80</priority>
-</url>
-<url>
   <loc>https://h2obros.com/screen-cleaning</loc>
   <priority>0.80</priority>
 </url>
@@ -85,14 +73,6 @@
 </url>
 <url>
   <loc>https://h2obros.com/how-often-to-clean-gutters</loc>
-  <priority>0.55</priority>
-</url>
-<url>
-  <loc>https://h2obros.com/soft-wash-vs-pressure-wash</loc>
-  <priority>0.55</priority>
-</url>
-<url>
-  <loc>https://h2obros.com/black-streaks-on-roof</loc>
   <priority>0.55</priority>
 </url>
 </urlset>
